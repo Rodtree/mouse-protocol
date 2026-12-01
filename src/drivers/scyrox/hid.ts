@@ -142,4 +142,3 @@ export class ScyroxHidClient extends LamzuAtlantisHidClient {
     return true;
   }
 }
-
