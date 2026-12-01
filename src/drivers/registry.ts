@@ -318,4 +318,3 @@ export function deviceBrand(client: SupportedClient): string {
   if (client instanceof KsnakeHidClient && isNoirM2NexDevice(client.device)) return "Noir Gear";
   return driverFor(client.device)?.brand ?? "Unknown";
 }
-
