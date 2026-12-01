@@ -232,4 +232,3 @@ test("the handshake decodes the wired V8's reply and maps MIDs to models", () =>
   for (const mid of [2, 12, 13]) assert.equal(scyroxModelForMid(mid), "V6");
   assert.equal(scyroxModelForMid(5), undefined);
 });
-
